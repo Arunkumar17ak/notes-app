@@ -5,7 +5,8 @@ pipeline {
 
         stage('Clone') {
             steps {
-                git 'https://github.com/Arunkumar17ak/notes-app.git'
+                git branch: 'main',
+                url: 'https://github.com/Arunkumar17ak/notes-app.git'
             }
         }
 
